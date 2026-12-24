@@ -1,0 +1,31 @@
+# Local integration materials / third-party dependencies
+/external/*
+!/external/README.md
+
+# Vivado generated projects, output products and logs
+/build/
+*.xpr
+*.jou
+*.log
+*.str
+*.dcp
+*.bit
+*.bin
+*.ltx
+*.wdb
+*.wcfg
+*.cache/
+*.gen/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+.Xil/
+webtalk*
+vivado*.backup.*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
